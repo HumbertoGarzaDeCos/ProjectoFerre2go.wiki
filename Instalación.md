@@ -1,7 +1,7 @@
 # Preparacion:
 La aplicacion utiliza 10 tablas en la base de datos dentro de un esquema denominado qa, mismas que se describen a continuación.
 **abastecimiento**:
-> CREATE TABLE `abastecimiento` (
+* CREATE TABLE `abastecimiento` (
   `id` int NOT NULL AUTO_INCREMENT,
   `fecha` date NOT NULL,
   `cantidad` int NOT NULL,
@@ -11,13 +11,13 @@ La aplicacion utiliza 10 tablas en la base de datos dentro de un esquema denomin
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 **admin**:
-> CREATE TABLE `admin` (
+* CREATE TABLE `admin` (
   `id` int NOT NULL,
   `u` blob NOT NULL,
   `p` blob NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 articulos:
-> CREATE TABLE `articulos` (
+* CREATE TABLE `articulos` (
   `id` int NOT NULL AUTO_INCREMENT,
   `idPedido` int NOT NULL,
   `idProducto` int NOT NULL,
@@ -30,14 +30,14 @@ articulos:
   CONSTRAINT `articulos_ibfk_2` FOREIGN KEY (`idPedido`) REFERENCES `pedidos` (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8
 **categorias**:
-> CREATE TABLE `categorias` (
+* CREATE TABLE `categorias` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` blob NOT NULL,
   `activo` int NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
 **clientes**:
-> CREATE TABLE `clientes` (
+* CREATE TABLE `clientes` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` blob NOT NULL,
   `direccion` blob NOT NULL,
@@ -48,7 +48,7 @@ articulos:
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8
 **pedidos**:
-> CREATE TABLE `pedidos` (
+* CREATE TABLE `pedidos` (
   `id` int NOT NULL AUTO_INCREMENT,
   `numArticulos` int NOT NULL,
   `nombreCliente` blob NOT NULL,
@@ -63,7 +63,7 @@ articulos:
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8
 **producto_categoria**:
-> CREATE TABLE `producto_categoria` (
+* CREATE TABLE `producto_categoria` (
   `id` int NOT NULL AUTO_INCREMENT,
   `idCat` int NOT NULL,
   `idProd` int NOT NULL,
@@ -74,7 +74,7 @@ articulos:
   CONSTRAINT `producto_categoria_ibfk_2` FOREIGN KEY (`idCat`) REFERENCES `categorias` (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8
 **productos**:
-> CREATE TABLE `productos` (
+* CREATE TABLE `productos` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` blob NOT NULL,
   `sku` blob NOT NULL,
@@ -87,14 +87,14 @@ articulos:
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
 **proveedores**:
-> CREATE TABLE `proveedores` (
+* CREATE TABLE `proveedores` (
   `id` int NOT NULL AUTO_INCREMENT,
   `nombre` blob NOT NULL,
   `telefono` decimal(10,0) NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 **proveedorproducto**:
-> CREATE TABLE `proveedorproducto` (
+* CREATE TABLE `proveedorproducto` (
   `id` int NOT NULL AUTO_INCREMENT,
   `idProv` int NOT NULL,
   `idProd` int NOT NULL,
