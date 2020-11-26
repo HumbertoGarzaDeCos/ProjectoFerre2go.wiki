@@ -22,7 +22,10 @@ La aplicacion utiliza 10 tablas en la base de datos dentro de un esquema denomin
   `u` blob NOT NULL,
   `p` blob NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
-articulos:
+
+***
+
+**articulos**:
 * CREATE TABLE `articulos` (
   `id` int NOT NULL AUTO_INCREMENT,
   `idPedido` int NOT NULL,
@@ -35,6 +38,9 @@ articulos:
   CONSTRAINT `articulos_ibfk_1` FOREIGN KEY (`idProducto`) REFERENCES `productos` (`id`),
   CONSTRAINT `articulos_ibfk_2` FOREIGN KEY (`idPedido`) REFERENCES `pedidos` (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8
+
+***
+
 **categorias**:
 * CREATE TABLE `categorias` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -42,6 +48,9 @@ articulos:
   `activo` int NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
+
+***
+
 **clientes**:
 * CREATE TABLE `clientes` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -53,6 +62,9 @@ articulos:
   `email` blob NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8
+
+***
+
 **pedidos**:
 * CREATE TABLE `pedidos` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -68,6 +80,9 @@ articulos:
   `total` double NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8
+
+***
+
 **producto_categoria**:
 * CREATE TABLE `producto_categoria` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -79,6 +94,9 @@ articulos:
   CONSTRAINT `producto_categoria_ibfk_1` FOREIGN KEY (`idProd`) REFERENCES `productos` (`id`),
   CONSTRAINT `producto_categoria_ibfk_2` FOREIGN KEY (`idCat`) REFERENCES `categorias` (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8
+
+***
+
 **productos**:
 * CREATE TABLE `productos` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -92,6 +110,9 @@ articulos:
   `alerta` int NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8
+
+***
+
 **proveedores**:
 * CREATE TABLE `proveedores` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -99,6 +120,9 @@ articulos:
   `telefono` decimal(10,0) NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+***
+
 **proveedorproducto**:
 * CREATE TABLE `proveedorproducto` (
   `id` int NOT NULL AUTO_INCREMENT,
