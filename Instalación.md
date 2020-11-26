@@ -1,5 +1,8 @@
 # Preparacion:
 La aplicacion utiliza 10 tablas en la base de datos dentro de un esquema denominado qa, mismas que se describen a continuación.
+
+***
+
 **abastecimiento**:
 * CREATE TABLE `abastecimiento` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -10,6 +13,9 @@ La aplicacion utiliza 10 tablas en la base de datos dentro de un esquema denomin
   `precioUnitario` double NOT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
+***
+
 **admin**:
 * CREATE TABLE `admin` (
   `id` int NOT NULL,
