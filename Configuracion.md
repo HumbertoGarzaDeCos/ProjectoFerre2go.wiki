@@ -1,0 +1,1 @@
+El sistema no utiliza ninguna configuración diferente a la predeterminada
