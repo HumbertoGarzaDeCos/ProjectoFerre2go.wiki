@@ -3,6 +3,7 @@ Dueño y creador: Ing. Humberto Enoch Garza de Cos
 Requisitos:
 1. Cuenta de github
 2. Aplicación gitbash 
+
 A traves de la aplicacion gitbash se clona el repositorio de manera local con el comando git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY, el url lo puedes obtener debajo del boton Code en la parte http del poryecto.
 Para crear un branch bajo cualquier branch se usa el comando de gitbash git checkout -b BRANCHINFERIOR BRANCHSUPERIOR Para que el branch se guarde use el comando git push --set-upstream origin BRANCHINFERIOR. 
 
